@@ -1,0 +1,7 @@
+# OMC orchestration state (not part of the docs)
+.omc/
+
+# OS / editor
+Thumbs.db
+.DS_Store
+*.swp
